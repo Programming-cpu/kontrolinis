@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="553.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.kontrolinis.FormController">
+   <children>
+      <TextField fx:id="nameField" layoutX="226.0" layoutY="36.0" promptText="Name" />
+      <ComboBox fx:id="typeField" layoutX="225.0" layoutY="83.0" prefWidth="150.0" promptText="program type" />
+      <TextField fx:id="participantField" layoutX="226.0" layoutY="129.0" promptText="Participant count" />
+      <DatePicker fx:id="startDateField" layoutX="214.0" layoutY="170.0" promptText="start date" />
+      <DatePicker fx:id="endDateField" layoutX="213.0" layoutY="213.0" promptText="End date" />
+      <TextArea fx:id="instructorField" layoutX="138.0" layoutY="251.0" prefHeight="124.0" prefWidth="327.0" promptText="instructors" />
+      <TextField fx:id="priceField" layoutX="226.0" layoutY="394.0" promptText="price" />
+      <ComboBox fx:id="techField" layoutX="225.0" layoutY="445.0" prefWidth="150.0" promptText="technique" />
+      <Button layoutX="274.0" layoutY="489.0" mnemonicParsing="false" onAction="#createNewProgram" text="Create" />
+   </children>
+</AnchorPane>
